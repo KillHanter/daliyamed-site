@@ -1,0 +1,14 @@
+<svg width="460" height="130" viewBox="0 0 460 130" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="460" height="130" fill="white"/>
+  <g transform="translate(18,10)">
+    <path d="M47 18C31 4 9 12 9 37C9 55 24 67 47 82C70 67 85 55 85 37C85 12 63 4 47 18Z" stroke="#078B8B" stroke-width="6" fill="white"/>
+    <rect x="39" y="31" width="16" height="37" rx="2" fill="#B40808"/>
+    <rect x="28" y="42" width="37" height="16" rx="2" fill="#B40808"/>
+
+    <text x="105" y="43" font-family="Arial, sans-serif" font-size="36" font-weight="800" fill="#B40808">ДалияМед</text>
+    <text x="108" y="75" font-family="Arial, sans-serif" font-size="22" font-weight="800" fill="#B40808">Медицинский центр</text>
+
+    <path d="M100 91H188L201 75L215 103L232 84L247 91H350" stroke="#078B8B" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="365" cy="91" r="12" stroke="#078B8B" stroke-width="6" fill="white"/>
+  </g>
+</svg>
